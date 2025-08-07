@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html kang="id">
+    <head> 
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Portofolio saya</title>
+        <link rel="stylesheet" href="style.css" />
+        
+    </head>
+    <body>
+        <!-- Navbar -->
+        <nav id="navbar">
+            <div class="container nav-container">
+                <h2 class="logo">Portofolio saya</h2>
+                <ul class="nav-links">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#skills">Keahlian</a></li>
+                    <li><a href="#projects">Proyek</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+                <div class="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero section -->
+         <section id="home" class="hero">
+            <div class="container">
+                <h1>Halo, Saya <span>Muhammad Muchlis</span></h1>
+                <p>Backend Developer</p>
+                <a href="#projects" class="btn">Lihat Proyek</a>        
+            </div>
+         </section>
+
+         <!-- about section -->
+          <section id="about" class="about">
+            <div class="container">
+                <h2>Tentang Saya</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Saya seorang programer baru yang berfokus pada <strong>Backend Development</strong>. Saya belajar tentang pemrograman kurang lebih satu bulan dengan menggunakan bahsa pemrograman <strong>GOLANG</strong>. Ini adalah projek pertama Saya.
+                        </p>
+                        <p>
+                            Saya suka untuk mempelajari hal baru dan sangat ingin agar bisa menguasai hal baru tersebut terutama HTML, CSS, dan JAVASCRIPT.
+                        </p>
+                    </div>
+                    <div class="about-img">
+                        <img src="./asset/profil.jpeg" alt="Foto Profil"/>
+                    </div>
+                </div>
+            </div>
+          </section>
+
+          <!-- Skills Section -->
+           <section id="skills" class="skills">
+            <div class="container">
+                <h2>Keahlian Saya</h2>
+                <div calss="skills-grid">
+                    <div class="skill-item">
+                        <h3>HTML & CSS</h3>
+                        <P>Membuat tampilan web yang responsif dan moderen.</P>
+                    </div>
+                    <div class="skill-item">
+                        <h3>javaScript</h3>
+                        <p>Interaksi dinamis dan pengembangan aplikasi web.</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>React.js</h3>
+                        <p>Pengembangan antarmuka berbasis komponen.</p>
+                    </div>
+                </div>
+            </div>
+           </section>
+           
+           <!-- Project Section -->
+            <section id="projects" class="projects">
+                <div class="container">
+                    <h2>Proyek Terbaru</h2>
+                    <div class="proejcts-grid">
+                        <div class="proejcts-card">
+                        
+                            <h3>Website Toko online</h3>
+                            <p>Website e-commerce sederhana dengan keranjang belanja.</p>
+                            <a href="#" class="btn">Lihat Proyek</a>
+                        </div>
+                        <div class="proejcts-card">
+                            <h3>Aplikasi Todo List</h3>
+                            <p>Aplikasi pengelola tugas dengan fitur drag & drop.</p>
+                            <a href="#" class="btn">Lihat Proyek</a>
+                        </div>
+                        <div class="proejcts-card">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+             <section id="contact" class="contact">
+                <div class="container">
+                    <h2>Kontak Saya</h2>
+                    <form id="contactForm" class="contact-form">
+                        <input type="text" placeholder="Nama Anda" required/>
+                        <input type="email" placeholder="Email Anda" required />
+                        <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                        <button type="submit" class="btn">Kirim Pesan</button>
+                    </form>
+                </div>
+             </section>
+
+             <!-- Footer -->
+              <footer>
+                <div class="container">
+                    <p>&copy; 2025 Portofolio Saya. Di buat dengan kesabaran dan ketekunan</p>
+                </div>
+              </footer>
+              <script src="script.js" defer></script>
+
+    </body>
+</html>
