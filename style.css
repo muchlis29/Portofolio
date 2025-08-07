@@ -176,6 +176,7 @@ nav {
     border-radius: 10px;
     box-shadow: 1px 5px 15px rgba(0,0,0,0.5);
     text-align: center;
+    cursor: pointer;
 }
 
 .skill-item h3 {
